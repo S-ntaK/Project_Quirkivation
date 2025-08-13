@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "quote": "Don't take life too seriously. No one gets out alive anyway.",
+    "category": "green",
+    "tone": "sarcastic",
+    "mood": "happy",
+    "context": "mindset",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 2,
+    "quote": "Give 100%, unless you're donating blood.",
+    "category": "yellow",
+    "tone": "humorous",
+    "mood": "relaxed",
+    "context": "punchline",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 3,
+    "quote": "You're not procrastinating. You're just doing unimportant things. As usual.",
+    "category": "yellow",
+    "tone": "witty",
+    "mood": "reflective",
+    "context": "procrastination",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 4,
+    "quote": "The elevator to success is broken. Take the stairs, one painfully slow step at a time.",
+    "category": "red",
+    "tone": "ironic",
+    "mood": "thoughtful",
+    "context": "mindset",
+    "frequency": "rare",
+    "generated_by": "ai"
+  },
+  {
+    "id": 5,
+    "quote": "BOOM........ You're motivated. Now go do something. Or don't.",
+    "category": "severe",
+    "tone": "cheeky",
+    "mood": "serious",
+    "context": "motivation",
+    "frequency": "rare",
+    "generated_by": "ai"
+  },
+  {
+    "id": 6,
+    "quote": "Let's be honest, you don't have what it takes. Start building what it takes.",
+    "category": "red",
+    "tone": "edgy",
+    "mood": "bold",
+    "context": "confidence",
+    "frequency": "epic",
+    "generated_by": "ai"
+  },
+  {
+    "id": 7,
+    "quote": "Dream big. Hit snooze five more times.",
+    "category": "green",
+    "tone": "sarcastic",
+    "mood": "happy",
+    "context": "morning",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 8,
+    "quote": "You miss 100% of the naps you don't take.",
+    "category": "yellow",
+    "tone": "humorous",
+    "mood": "relaxed",
+    "context": "weekend",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 9,
+    "quote": "Follow your dreams. Except the one where you're falling. That's a no-no.",
+    "category": "yellow",
+    "tone": "witty",
+    "mood": "reflective",
+    "context": "night",
+    "frequency": "rare",
+    "generated_by": "ai"
+  },
+  {
+    "id": 10,
+    "quote": "Success is like Wi-Fi. Just when you need it most—it drops.",
+    "category": "red",
+    "tone": "ironic",
+    "mood": "thoughtful",
+    "context": "stress",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 11,
+    "quote": "Be a pineapple: stand tall, wear a crown, and get weird looks at the grocery store.",
+    "category": "green",
+    "tone": "punchline",
+    "mood": "happy",
+    "context": "positivity",
+    "frequency": "rare",
+    "generated_by": "ai"
+  },
+  {
+    "id": 12,
+    "quote": "Work hard in silence. Let your coffee do the talking.",
+    "category": "yellow",
+    "tone": "sarcastic",
+    "mood": "tired",
+    "context": "morning",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 13,
+    "quote": "You were not born to just pay bills and lose socks.",
+    "category": "green",
+    "tone": "inspiring",
+    "mood": "bold",
+    "context": "mindset",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 14,
+    "quote": "Your comfort zone called. It said to stay forever. Don't listen.",
+    "category": "yellow",
+    "tone": "inspiring",
+    "mood": "bold",
+    "context": "motivation",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 15,
+    "quote": "If at first you don't succeed, redefine success.",
+    "category": "red",
+    "tone": "cheeky",
+    "mood": "thoughtful",
+    "context": "mindset",
+    "frequency": "rare",
+    "generated_by": "ai"
+  },
+  {
+    "id": 16,
+    "quote": "You can do anything—except maybe math without a calculator.",
+    "category": "yellow",
+    "tone": "humorous",
+    "mood": "relaxed",
+    "context": "confidence",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 17,
+    "quote": "Confidence is 10% hard work, 90% good lighting.",
+    "category": "green",
+    "tone": "punchline",
+    "mood": "happy",
+    "context": "confidence",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 18,
+    "quote": "If opportunity doesn't knock, build a door. And add a peephole.",
+    "category": "yellow",
+    "tone": "witty",
+    "mood": "reflective",
+    "context": "motivation",
+    "frequency": "common",
+    "generated_by": "ai"
+  },
+  {
+    "id": 19,
+    "quote": "Be yourself—everyone else is too tired to care.",
+    "category": "green",
+    "tone": "sarcastic",
+    "mood": "relaxed",
+    "context": "mindset",
+    "frequency": "rare",
+    "generated_by": "ai"
+  },
+  {
+    "id": 20,
+    "quote": "Fall down seven times. Get up eight. Complain nine.",
+    "category": "red",
+    "tone": "ironic",
+    "mood": "bold",
+    "context": "stress",
+    "frequency": "common",
+    "generated_by": "ai"
+  }
+]
